@@ -146,7 +146,7 @@ console.log(numbers.find((x)=> x % 2 === 0));
 console.log(numbers.findIndex((x) => x % 2 === 0));
 
 // reduce()
-console.log
+console.log(numbers.reduce((p, n) => p + n, 0));
  
 
 
