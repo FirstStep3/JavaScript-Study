@@ -45,7 +45,7 @@ let side = 6;
 for (let i = 0; i < side; i++) {
     // 1. 공백 넣기 (점점 줄어듦)
     for (let j = 0; j < side - i - 1; j++) {
-        triangle += ' ';
+        triangle += '';
     }
     // 2. 별 넣기 (1, 3, 5, 7... 홀수로 늘어남)
     for (let k = 0; k < (i * 2 + 1); k++) {
