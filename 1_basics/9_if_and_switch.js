@@ -23,7 +23,7 @@ if(number % 2 === 0){
 
 const englishDay = 'monday';
 
-let koreanDay;
+let koreanDay; // const는 선언과 동시에 반드시 값을 할당해야 하므로 let 사용
 
 switch(englishDay){
     case 'monday':

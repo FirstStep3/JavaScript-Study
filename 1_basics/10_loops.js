@@ -37,6 +37,33 @@ for(let i = 0; i < side; i++){
 }
     console.log(square);
 
+
+// 피라미드 삼각형 코드
+let triangle = '';
+let side = 6;
+
+for (let i = 0; i < side; i++) {
+    // 1. 공백 넣기 (점점 줄어듦)
+    for (let j = 0; j < side - i - 1; j++) {
+        triangle += ' ';
+    }
+    // 2. 별 넣기 (1, 3, 5, 7... 홀수로 늘어남)
+    for (let k = 0; k < (i * 2 + 1); k++) {
+        triangle += '*';
+    }
+    triangle += '\n'; // 줄바꿈
+}
+
+console.log(triangle);
+
+//  출력 결과
+//      *
+//     ***
+//    *****
+//   *******
+
+
+
 /**
  * for ... in  // for in은 인덱스 값 출력
  */

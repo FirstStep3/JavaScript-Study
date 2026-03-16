@@ -40,19 +40,29 @@ console.log('------------------');
  * 연산자의 위치
  * 
  */
-let reusult = 1;
-console.log(reusult);
 
-reusult = number ++; // 연산자(++)가 뒤에오면 앞에 있는 result가 먼저 실행되고 나서 값이 증가되기 때문에 1, 2가 출력된다
-console.log(reusult, number);
+let result = 1;
+console.log(result); // (1) 출력: 1
 
-reusult = number --; // 위에서 number가 2가 되었기 때문에 result는 2가 되고 number는 1이 된다.
-console.log(reusult, number);
+// 1. 후위 증가 (나중에 더함)
+result = number ++; 
+// 동작: result에 현재 number값(1)을 먼저 할당하고, 그 후에 number를 2로 올림
+console.log(result, number); // (2) 출력: 1, 2
 
-reusult = ++ number; // 연산자(++)가 앞에 오면 number가 먼저 증가되고 result가 실행되기 때문에 2, 2가 출력된다.
+// 2. 후위 감소 (나중에 뺌)
+result = number --; 
+// 동작: result에 현재 number값(2)을 먼저 할당하고, 그 후에 number를 1로 내림
+console.log(result, number); // (3) 출력: 2, 1
 
-reusult = -- number; 
-console.log(reusult, number); // 위에서 number가 2가 되었기 때문에 result는 1이 되고 number는 1이 된다.
+// 3. 전위 증가 (먼저 더함)
+result = ++ number; 
+// 동작: number를 먼저 2로 올리고, 그 값을 result에 할당 (result는 2)
+
+// 4. 전위 감소 (먼저 뺌)
+result = -- number; 
+// 동작: number를 먼저 1로 내리고, 그 값을 result에 할당 (result는 1)
+console.log(result, number); // (4) 출력: 1, 1
+
 
 /**
  * 숫자 타입이 아닌 타입에 +, - 사용하면 어떻게 될까?
@@ -106,8 +116,8 @@ console.log(number);
 /**
  * 비교 연산자 (comparison operator)
  * 
- * 1) 값의 비교
- * 2) 값과 타입의 비교
+ * 1) 값의 비교 : ==, !=
+ * 2) 값과 타입의 비교 : ===, !==
  */
 
 console.log(5 == 5);
@@ -236,3 +246,4 @@ console.log(name);
 let name2;
 name2 ??= '코드팩토리'; // name2 = name2 ?? 코드팩토리';
 console.log(name2);
+

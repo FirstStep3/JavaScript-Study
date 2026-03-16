@@ -82,7 +82,7 @@ console.log(typeof isFalse);
 /**
  * undefined 타입
  * 
- * 사용자가 직접 값을 초기화하지 않았을때
+ * 사용자가 직접 값을 초기화하지 않았을때 // 값 할당 = 값 초기화
  * 지정되는 값이다.
  * 
  * 직접 undefiend로 값을 초기화하는건 지양한다.
@@ -169,10 +169,10 @@ console.log(iveMembersArray);
 console.log(typeof iveMembersArray);
 
 /**
- * static typing -> 변수를 선언할 때 어떤 타입의 변수를 선언할지 명시한다.
+ * static typing -> 변수를 선언할 때 어떤 타입의 변수를 선언할지 명시한다. = 변수 한번 선언하면 계속 고정이다
  *                  // C
  * 
- * dynamic typing -> 변수의 타입을 명시적으로 선언하지 않고 값에 의해 타입을 "추론"한다.
+ * dynamic typing -> 변수의 타입을 명시적으로 선언하지 않고 값에 의해 타입을 "추론"한다. // 변수 한번 선언해도 다른걸로 바꿀 수 있음 ex) number 변수 선언 -> string 변수 문자열
  * JS -> dynamic typing
  */
 
